@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\II novbe\\Desktop\\Event\\WebApplication2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2BF8E80D-D09B-4BE6-AC4D-3C757BCC185A}|WebApplication2\\WebApplication2.csproj|c:\\users\\ii novbe\\desktop\\event\\webapplication2\\webapplication2\\viewsmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BF8E80D-D09B-4BE6-AC4D-3C757BCC185A}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\viewsmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BF8E80D-D09B-4BE6-AC4D-3C757BCC185A}|WebApplication2\\WebApplication2.csproj|c:\\users\\ii novbe\\desktop\\event\\webapplication2\\webapplication2\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BF8E80D-D09B-4BE6-AC4D-3C757BCC185A}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BF8E80D-D09B-4BE6-AC4D-3C757BCC185A}|WebApplication2\\WebApplication2.csproj|c:\\users\\ii novbe\\desktop\\event\\webapplication2\\webapplication2\\models\\slider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BF8E80D-D09B-4BE6-AC4D-3C757BCC185A}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\slider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BF8E80D-D09B-4BE6-AC4D-3C757BCC185A}|WebApplication2\\WebApplication2.csproj|c:\\users\\ii novbe\\desktop\\event\\webapplication2\\webapplication2\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BF8E80D-D09B-4BE6-AC4D-3C757BCC185A}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BF8E80D-D09B-4BE6-AC4D-3C757BCC185A}|WebApplication2\\WebApplication2.csproj|c:\\users\\ii novbe\\desktop\\event\\webapplication2\\webapplication2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BF8E80D-D09B-4BE6-AC4D-3C757BCC185A}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BF8E80D-D09B-4BE6-AC4D-3C757BCC185A}|WebApplication2\\WebApplication2.csproj|c:\\users\\ii novbe\\desktop\\event\\webapplication2\\webapplication2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BF8E80D-D09B-4BE6-AC4D-3C757BCC185A}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BF8E80D-D09B-4BE6-AC4D-3C757BCC185A}|WebApplication2\\WebApplication2.csproj|c:\\users\\ii novbe\\desktop\\event\\webapplication2\\webapplication2\\wwwroot\\progress.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2BF8E80D-D09B-4BE6-AC4D-3C757BCC185A}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\wwwroot\\progress.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeVM.cs",
+              "DocumentMoniker": "C:\\Users\\II novbe\\Desktop\\Event\\WebApplication2\\WebApplication2\\ViewsModels\\HomeVM.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\ViewsModels\\HomeVM.cs",
+              "ToolTip": "C:\\Users\\II novbe\\Desktop\\Event\\WebApplication2\\WebApplication2\\ViewsModels\\HomeVM.cs",
+              "RelativeToolTip": "WebApplication2\\ViewsModels\\HomeVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T15:38:30.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\II novbe\\Desktop\\Event\\WebApplication2\\WebApplication2\\DAL\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\DAL\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\II novbe\\Desktop\\Event\\WebApplication2\\WebApplication2\\DAL\\AppDbContext.cs",
+              "RelativeToolTip": "WebApplication2\\DAL\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T15:36:45.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\II novbe\\Desktop\\Event\\WebApplication2\\WebApplication2\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\II novbe\\Desktop\\Event\\WebApplication2\\WebApplication2\\Models\\Product.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T15:31:50.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Slider.cs",
+              "DocumentMoniker": "C:\\Users\\II novbe\\Desktop\\Event\\WebApplication2\\WebApplication2\\Models\\Slider.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\Slider.cs",
+              "ToolTip": "C:\\Users\\II novbe\\Desktop\\Event\\WebApplication2\\WebApplication2\\Models\\Slider.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\Slider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T15:31:51.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\II novbe\\Desktop\\Event\\WebApplication2\\WebApplication2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\II novbe\\Desktop\\Event\\WebApplication2\\WebApplication2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebApplication2\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T15:24:49.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "progress.html",
+              "DocumentMoniker": "C:\\Users\\II novbe\\Desktop\\Event\\WebApplication2\\WebApplication2\\wwwroot\\progress.html",
+              "RelativeDocumentMoniker": "WebApplication2\\wwwroot\\progress.html",
+              "ToolTip": "C:\\Users\\II novbe\\Desktop\\Event\\WebApplication2\\WebApplication2\\wwwroot\\progress.html",
+              "RelativeToolTip": "WebApplication2\\wwwroot\\progress.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-15T15:26:25.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\II novbe\\Desktop\\Event\\WebApplication2\\WebApplication2\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Program.cs",
+              "ToolTip": "C:\\Users\\II novbe\\Desktop\\Event\\WebApplication2\\WebApplication2\\Program.cs",
+              "RelativeToolTip": "WebApplication2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T14:22:55.207Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
